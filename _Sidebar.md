@@ -1,4 +1,4 @@
-*CodeSmell Wiki*
+**CodeSmell Wiki**
 
 * [Home Page](https://github.com/vikiru/CodeSmell/wiki)
 
