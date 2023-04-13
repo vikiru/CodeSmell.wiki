@@ -2,7 +2,7 @@
 
 ## Project Description
 
-CodeSmell is a tool for detecting and visualizing code smells for object-oriented languages, primarily Java. Code smells are a costly infection in source code which can cause further damage as development progresses if not properly addressed early on. This tool aims to aid in detecting these smells and notifying the user of potential areas to direct their focus on by focusing on a set of 9 smells.
+CodeSmell is a tool for detecting and visualizing code smells for object-oriented languages, primarily Java. Code smells are a costly infection in source code which can cause further damage as development progresses if not properly addressed early on. This tool aims to aid in detecting these smells and notifying the user of potential areas to direct their focus on by analyzing a set of 9 smells.
 
 ### Code Smells
 
