@@ -23,7 +23,7 @@ Once this is done, you can run the JAR file using the following command:
 java -jar ./target/CodeSmell-1.0-SNAPSHOT-shaded.jar
 ```
 
-3. It is possible to skip the invocation of Joern, however for this to work, there must be an existing backup file present for the desired project (this is more running the program more than once on the same project). To do this, the following command can be used:
+3. It is possible to skip the invocation of Joern, however for this to work, there must be an existing backup file present for the desired project (this is used **ONLY** in cases where one wishes to run the program more than once on the same project). To do this, the following command can be used:
 
 ```bash
 mvn -Dskip=true javafx:run
