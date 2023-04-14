@@ -2,6 +2,7 @@
 
 * [Home Page](https://github.com/vikiru/CodeSmell/wiki)
 * [Setup and Installation](https://github.com/vikiru/CodeSmell/wiki/Setup-&-Installation)
+* [Running the CodeSmell tool](https://github.com/vikiru/CodeSmell/wiki/Running-the-CodeSmell-tool)
 
 **Milestone Progress for CodeSmell [Group #61]**
 * [Milestone 1](https://github.com/vikiru/CodeSmell/wiki/Milestone-1)
