@@ -3,7 +3,7 @@
 After ensuring that you have properly setup your environment on your machine, following the [Setup & Installation](https://github.com/vikiru/CodeSmell/wiki/Setup-&-Installation) section of the wiki, the CodeSmell tool can be started in a number of different ways.
 
 
-1. Start the tool via the command line using the following command (this is typically what will be used for 1st run of the tool):
+1. Start the tool via the command line using the following command (this is typically what will be used):
 
 ```bash
 mvn clean javafx:run
